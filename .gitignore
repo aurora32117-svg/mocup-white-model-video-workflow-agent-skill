@@ -1,0 +1,6 @@
+output/
+__pycache__/
+*.blend*
+*.mp4
+*.bvh
+.env
